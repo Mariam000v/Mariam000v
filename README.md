@@ -2,7 +2,7 @@
 
 **Biotechnology · Bioinformatics · Exploring Computational Biology**
 
-I’m fascinated by how nature solves complex problems. How do cells protect themselves, adapt to stress and repair damage? What could those mechanisms teach us about treating disease?
+I have always been curious about how living systems work and how they respond to challenges. What fascinates me most is how nature solves complex problems and how we can draw on those solutions to make new discoveries and develop new therapies.
 
 ## About me
 
