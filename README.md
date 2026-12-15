@@ -2,7 +2,9 @@
 
 **Biotechnology · Bioinformatics · Exploring Computational Biology**
 
-I have always been curious about how living systems work and how they respond to challenges. What fascinates me most is how nature solves complex problems and how we can draw on those solutions to make new discoveries and develop new therapies.
+Ever since I was young, I’ve loved solving puzzles and unravelling mysteries. That same curiosity draws me to biology. I’m fascinated by how living systems respond to challenges and how nature’s solutions might inspire new discoveries and therapies.
+
+Computational biology gives me a way to follow that curiosity by piecing together clues from different kinds of biological data. I’m especially motivated by unanswered questions about complex diseases like ALS. Why are some motor neurons more vulnerable than others, and what might we learn from those that resist damage?
 
 ## About me
 
