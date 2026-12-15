@@ -43,6 +43,4 @@ A collaborative investigation of long non-coding RNAs as potential biomarkers of
 
 I am continuing to strengthen my foundations in programming, mathematics, and computational methods, with a growing interest in applying machine learning to biological research.
 
-My long-term goal is to contribute to research that connects fundamental biological understanding with practical discovery, particularly in disease mechanisms, biomarker identification, and therapeutic development.
-
-I am especially interested in the possibilities that emerge when we learn from the complexity of living systems and use that knowledge to approach biological and biomedical challenges in new ways.
+My long-term goal is to contribute to research that bridges fundamental biological discoveries and their practical applications, particularly in understanding disease mechanisms and developing new diagnostic or therapeutic approaches.
