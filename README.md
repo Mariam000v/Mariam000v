@@ -30,7 +30,7 @@ My interests span several interconnected areas:
 
 [**Exploring lncRNAs as Biomarkers for Monitoring Hepatocellular Carcinoma Immunotherapy Response**](https://doi.org/10.21203/rs.3.rs-10483008/v1) — Preprint
 
-A collaborative investigation of long non-coding RNAs as potential biomarkers of immunotherapy response in hepatocellular carcinoma. My contribution focused on RNA-seq processing and alignment.
+Co-authored a study investigating long non-coding RNAs as potential biomarkers for monitoring immunotherapy response in hepatocellular carcinoma through transcriptomic analysis.
 
 [View project repository](https://github.com/Mariam000v/HCC-lncRNA-Immunotherapy)
 
