@@ -4,13 +4,15 @@
 
 ## About me
 
-What drew me to biotechnology was the puzzle of how a small molecular change can alter the fate of a cell. During my BSc in Biotechnology at the American University of Ras Al Khaimah, I studied how kidney cells respond to cisplatin-induced injury.
+What molecular events drive cancer cells to keep dividing or cause motor neurons to die in ALS? My fascination with ALS drew me to biotechnology, where I discovered how much we can learn from living systems to solve practical problems.
 
-I moved from the wet lab into bioinformatics to explore these questions across thousands of genes at once. Through HackBio internships and my ongoing Professional Diploma in Bioinformatics at Nile University, I’ve used R and Bash to analyse RNA-seq and whole-genome sequencing data. I’ve also worked on multi-omics integration and molecular docking.
+I learned bioinformatics through HackBio internships and my diploma studies because I wanted the freedom to ask my own research questions and explore them using public biological datasets.
+
+**Background** · BSc in Biotechnology (Cell and Molecular Biology) · Professional Diploma in Bioinformatics at Nile University (in progress)
 
 ## Research interests
 
-I’m especially curious about how changes in RNA splicing contribute to motor neuron vulnerability in ALS. I’m also interested in cancer biomarkers that could help track treatment response and in using molecular insights to identify potential drug targets.
+I’m interested in uncovering overlooked biomarkers, tracing how molecular events connect across pathways, and identifying targets for drug discovery and development.
 
 ## Selected work
 
